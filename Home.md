@@ -13,7 +13,7 @@ The effectiveness of emergency responses has a critical role in providing fast a
 
 ## Team Members
 
-| Team Members | School Numbers |
+| Team Members | Student Numbers |
 | ------------ | ---- |
 | Ceren ERDOĞAN       | 201911401    |
 | Şeyma SERT      |201911055    |
