@@ -1,10 +1,40 @@
+# Welcome to the AI-based Firefighting Vehicle Project Wiki Page
+
 ## Project Description 
 
 The effectiveness of emergency responses has a critical role in providing fast and reliable fire services. Especially in heavy urban traffic, fire trucks must reach fire scenes quickly and safely for life-saving interventions. This study presents a literature review of a simulation project that uses the Unity game engine and applies reinforcement learning (RL) techniques. The simulation focuses on the adaptive and rational response of fire trucks to various dynamics in traffic. It focuses on how these vehicles can effectively navigate in traffic.
 
 ## Documents
-[Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AI-based-Firefighting-Vehicle/blob/main/documents/Work%20Plan.xlsx)
+* [Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AI-based-Firefighting-Vehicle/blob/main/documents/Work%20Plan.xlsx)
 
-[Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AI-based-Firefighting-Vehicle/blob/main/documents/LiteratureReview.pdf)
+* [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AI-based-Firefighting-Vehicle/blob/main/documents/LiteratureReview.pdf)
 
-[Software Requirement Specification (SRS)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AI-based-Firefighting-Vehicle/wiki/Software-Requirement-Specification-(SRS))
+* [Software Requirement Specification (SRS)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AI-based-Firefighting-Vehicle/wiki/Software-Requirement-Specification-(SRS))
+
+## Team Members
+
+| Team Members | Okul Numarası |
+| ------------ | ---- |
+| Ceren ERDOĞAN       | 201911401    |
+| Şeyma SERT      |201911055    |
+| Esra  YALÇIN     | 201911069    |
+| Ömer Faruk YILDIRIM   | 202011062    |    
+| Efekan KARAKOÇ   | 201911208 |  
+
+## Advisor
+
+* [Abdül Kadir Görür](https://github.com/abdulkadirgorur)
+
+
+
+
+
+  
+
+
+
+
+
+
+
+
