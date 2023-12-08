@@ -1,1 +1,64 @@
-### Scope Of Project
+# Software Requirements Specification
+
+## 1.  Introduction
+
+### 1.1 Purpose of this Document
+This Software Requirements Specification (SRS) document is crafted to serve as a detailed guide for the development of an AI-driven fire engine autonomous control system, leveraging the Unity game engine and ROS 2. The primary aim of this document is to lay out a clear and concise framework that encompasses all technical and functional aspects of the system. It will cover the application of reinforcement learning (RL) techniques for autonomous control in a simulated environment, ensuring that every stage from design to implementation is well-defined. The document will act as a reference point for the development team, ensuring that the project adheres to its core objectives while navigating the complexities involved in integrating advanced simulation technologies with AI algorithms.
+
+### 1.2 Scope of Your Project
+The project is focused on developing an AI-driven fire engine autonomous control system within the Unity environment. A significant component of this undertaking involves utilizing reinforcement learning for autonomous control decision-making, tailored to navigate effectively through urban traffic scenarios. This system will be trained in a simulated environment, with a particular emphasis on learning to respond to various traffic conditions and reaching fire scenes efficiently and safely.The integration of Unity and ROS 2 forms a cornerstone of this project. Unity will provide the simulation platform, offering a realistic representation of urban environments and traffic situations. ROS 2, on the other hand, will be instrumental in processing virtual Lidar data. This data is crucial for the AI’s perception system, enabling it to understand and interact accurately with the simulated environment.
+
+A critical aspect of the project is the generation and visualization of point cloud data using ROS 2. This process will provide the necessary environmental details for the AI model, enhancing the realism of the simulation and the effectiveness of the training.
+
+Lastly, the project will be developed on the Ubuntu operating system. This choice is driven by Ubuntu's compatibility with both Unity and ROS 2, ensuring a stable and reliable development environment for the complex integration of these technologies.
+
+In summary, the project aims to combine advanced AI autonomous control strategies with a high-fidelity simulation environment to develop a next-generation fire engine autonomous control system. This system not only has the potential to enhance the effectiveness of emergency response in urban settings but also sets the stage for future innovations in autonomous vehicle technology.
+
+
+## 2. General Description
+
+### 2.1 Glossary
+
+### 2.2 User Characteristics
+
+### 2.3 Overview of Functional Requirements
+
+### 2.4 General Constraints and Assumptions
+
+## 3.Specific Requirements
+### 3.1 Interface Requirements
+
+### 3.1.1 User Interface
+
+### 3.1.2 Hardware Interface
+
+### 3.1.3 Software Interface
+
+### 3.1.4 Communication Interfaces
+
+### 3.2 Detailed Description of Functional Requirements
+
+### 3.2.1 Template for Describing Functional Requirements
+
+### 3.3 Non-Functional Requirements
+
+## 4.Analysis-UML
+
+### 4.1 Use Cases
+
+### 4.1.1 Draw a Use Case Diagram
+
+### 4.1.2 Describe Use Cases
+
+### 4.2 Functional Modeling (DFD)
+
+### 4.2.1 Draw DFD Diagrams (Level-0, Level-1, Level-2)
+
+###  4.2.2 Data Dictionary
+
+# 5.Team Member Contributions
+
+# 6.References or Resources Used
+
+
+
