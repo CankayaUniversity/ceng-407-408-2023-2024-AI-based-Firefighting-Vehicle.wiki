@@ -1,1 +1,0 @@
-[Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AI-based-Firefighting-Vehicle/blob/main/documents/LiteratureReview.pdf)
