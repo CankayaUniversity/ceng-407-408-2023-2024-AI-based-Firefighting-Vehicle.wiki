@@ -11,7 +11,7 @@ The effectiveness of emergency responses has a critical role in providing fast a
 
 * [Software Requirement Specification (SRS)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AI-based-Firefighting-Vehicle/wiki/Software-Requirement-Specification-(SRS))
 
-* [Project Website](http://www.aibasedfirefighting.site/)
+* [Project Website](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AI-based-Firefighting-Vehicle/wiki/Project-Website)
 
 ## Team Members
 
