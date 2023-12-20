@@ -7,7 +7,7 @@ The effectiveness of emergency responses has a critical role in providing fast a
 ## Documents
 * [Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AI-based-Firefighting-Vehicle/blob/main/documents/Work%20Plan.xlsx)
 
-* [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AI-based-Firefighting-Vehicle/blob/main/documents/LiteratureReview.pdf)
+* [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AI-based-Firefighting-Vehicle/wiki/Literature-Review)
 
 * [Software Requirement Specification (SRS)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AI-based-Firefighting-Vehicle/wiki/Software-Requirement-Specification-(SRS))
 
