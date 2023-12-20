@@ -413,24 +413,39 @@ studies in the field.
 ## References
 [1] Sutton, R.S., and Barto, A.G., "Reinforcement Learning: An Introduction", MIT Press, latest
 edition.
+
 [2]Mnih, V. et al., "Playing Atari with Deep Reinforcement Learning", DeepMind
 Technologies, 2013.
+
 [3]Silver, D. et al., "Mastering the game of Go with deep neural networks and tree search",
 Nature, 2016.
+
 [4]Lillicrap, T.P. et al., "Continuous control with deep reinforcement learning", arXiv, 2015.
+
 [5]Pan, Y., et al., "Virtual to Real Reinforcement Learning for Autonomous Driving", arXiv,
 2017.
+
 [6]Dosovitskiy, A., et al., "CARLA: An Open Urban Driving Simulator", arXiv, 2017.
 Books:
+
 "Deep Learning" by Ian Goodfellow, Yoshua Bengio, and Aaron Courville
+
 "Artificial Intelligence: A Modern Approach" by Stuart Russell and Peter Norvig
+
 "Python for Data Analysis" by Wes McKinney
+
 "Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow" by Aurélien Géron
+
 Online Resources and Documentation:
+
 Unity Official Documentation and User Guides
+
 Google AI Blog and DeepMind Publications
+
 OpenAI Research Blog and Publications
+
 IEEE Xplore Digital Library
+
 arXiv e-Print archive
 
 
