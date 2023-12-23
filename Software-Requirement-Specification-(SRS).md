@@ -47,7 +47,7 @@ Actor | In software and system engineering, an actor   represents an entity that
 Agent | In the context of AI and machine learning,   particularly in reinforcement learning, an agent is an entity that makes   decisions based on observations from the environment, seeking to achieve   certain goals.
 Python | A high-level, interpreted programming language known   for its simplicity and readability, widely used in software development,   including AI and machine learning applications.
 
-<!--EndFragment-->
+
 </body>
 
 </html>
