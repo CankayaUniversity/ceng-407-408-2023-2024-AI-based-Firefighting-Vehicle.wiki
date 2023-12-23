@@ -96,17 +96,42 @@ Consistency in Simulation Environment: The simulation environment in Unity is as
 ## 3.Specific Requirements
 ### 3.1 Interface Requirements
 
+### 3.1.1 User Interface
+
 Real-Time Data Visualization: Implement features for real-time visualization of the simulation, including the movement of the fire truck, traffic conditions, and Lidar-generated point cloud data.
 
 Performance Metrics Dashboard: A dashboard displaying key performance metrics such as response time, route efficiency, and compliance with neural networks and algorithms, allowing users to assess the AI's performance.
 
-### 3.1.1 User Interface
-
 ### 3.1.2 Hardware Interface
+
+Computing Power: Adequate computing power is required to handle the AI algorithms, Unity simulations, and ROS 2 data processing, which may involve high-performance CPUs and GPUs.
+
+Sensor Integration: Compatibility with virtual and, potentially, real Lidar sensors for gathering environmental data within the simulation and in real-world testing scenarios.
+
+Network Capabilities: Adequate network hardware to ensure stable and fast data transfer, especially important for real-time simulations and cloud-based data processing.
+
+Peripheral Support: Support for various peripherals such as monitors for visualization, input devices (keyboard, mouse), 
 
 ### 3.1.3 Software Interface
 
+Unity Engine Compatibility: Ensure compatibility with the latest or most stable version of the Unity engine for creating and running the simulations.
+
+ROS 2 Integration: Seamless integration with ROS 2 for handling Lidar data and point cloud processing.
+
+AI and Machine Learning Libraries: Incorporation of necessary AI and machine learning libraries, particularly those relevant to reinforcement learning.
+
+Operating System Support: Ensure system compatibility with the Ubuntu operating system, including necessary drivers and software dependencies.
+
 ### 3.1.4 Communication Interfaces
+
+Data Transfer Protocols: Establish robust data transfer protocols for the seamless flow of information between Unity, ROS 2, and any other integrated systems.
+
+API Integration: Develop or integrate APIs (Application Programming Interfaces) for efficient communication between different software components and external data sources.
+
+Security Protocols: Implement secure communication protocols to protect data integrity and privacy, especially when transferring data over networks.
+
+Real-Time Communication Support: Ensure that communication interfaces can handle real-time data exchange with minimal latency for effective simulation 
+and AI performance monitoring.
 
 ### 3.2 Detailed Description of Functional Requirements
 
