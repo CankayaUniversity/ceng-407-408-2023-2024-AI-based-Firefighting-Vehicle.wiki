@@ -17,6 +17,13 @@ In summary, the project aims to combine advanced AI autonomous control strategie
 
 ## 2. General Description
 
+Simulation Environment: Utilizing Unity, the project will create a detailed simulation of urban traffic scenarios where the AI model can be trained and tested.
+AI Navigation: The core of the project is to develop an AI model that uses reinforcement learning to navigate a fire truck through simulated traffic, learning from each scenario to improve its decision-making.
+Lidar Data Integration: Incorporating ROS 2, the project will process and visualize point cloud data generated from virtual Lidar sensors, providing critical environmental insights for the AI.
+User Interaction: The system will include interfaces for users to interact with the simulation, observe AI performance, and adjust training scenarios.
+Real-World Application: The project aims to develop strategies and techniques that are transferable to real-world fire engine navigation, considering the constraints and dynamics of actual traffic environments.
+Technical Framework: Developed on Ubuntu, the project ensures compatibility and efficiency in integrating Unity and ROS 2 for simulation and data processing.
+
 ### 2.1 Glossary
 
 ### 2.2 User Characteristics
