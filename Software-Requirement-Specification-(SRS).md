@@ -49,9 +49,7 @@ Python | A high-level, interpreted programming language known   for its simplici
 
 <!--EndFragment-->
 
-</body>
 
-</html>
 
 ### 2.2 User Characteristics
 
