@@ -54,6 +54,16 @@ Python | A high-level, interpreted programming language known   for its simplici
 
 ### 2.2 User Characteristics
 
+echnical Proficiency: Users are expected to have a basic understanding of AI and machine learning concepts, particularly in reinforcement learning, to effectively interact with the system.
+
+Familiarity with Simulation Tools: Users should be comfortable working with simulation environments, especially those familiar with Unity for real-time simulations.
+
+Understanding of Robotics Concepts: Knowledge of robotics, particularly familiarity with ROS (Robot Operating System), is beneficial for users, especially when dealing with point cloud data and Lidar information.
+
+Problem-Solving Skills: Users should possess strong analytical and problem-solving skills to interpret the system's outputs and make informed decisions during simulations.
+
+Adaptability: As the system involves a blend of advanced technologies, users should be adaptable and open to learning new tools and interfaces.
+
 ### 2.3 Overview of Functional Requirements
 
 ### 2.4 General Constraints and Assumptions
