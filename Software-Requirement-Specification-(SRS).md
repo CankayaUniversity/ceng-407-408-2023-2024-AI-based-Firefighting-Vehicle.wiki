@@ -96,6 +96,9 @@ Consistency in Simulation Environment: The simulation environment in Unity is as
 ## 3.Specific Requirements
 ### 3.1 Interface Requirements
 
+Real-Time Data Visualization: Implement features for real-time visualization of the simulation, including the movement of the fire truck, traffic conditions, and Lidar-generated point cloud data.
+Performance Metrics Dashboard: A dashboard displaying key performance metrics such as response time, route efficiency, and compliance with neural networks and algorithms, allowing users to assess the AI's performance.
+
 ### 3.1.1 User Interface
 
 ### 3.1.2 Hardware Interface
