@@ -33,14 +33,17 @@ Technical Framework: Developed on Ubuntu, the project ensures compatibility and 
 
 <!--StartFragment-->
 
-
 Term | Definition
 -- | --
-AI (Artificial Intelligence) | A branch of computer science focused on creating   systems that can perform tasks that typically require human intelligence.
-RL (Reinforcement Learning) | An area of machine learning where an AI agent learns   to make decisions by performing actions and receiving feedback from the   environment.
+AI
+(Artificial Intelligence) | A branch of computer science focused on creating   systems that can perform tasks that typically require human intelligence.
+RL
+(Reinforcement Learning) | An area of machine learning where an AI agent learns   to make decisions by performing actions and receiving feedback from the   environment.
 Unity | A cross-platform game engine widely used for   developing interactive 3D applications, including simulations and games.
-ROS    (Robot Operating System) | An open-source robotics middleware suite, used for   building complex robotic applications.
-Lidar   (Light Detection and Ranging) | A remote sensing method that uses light in the form of   a pulsed laser to measure distances.
+ROS
+(Robot Operating System) | An open-source robotics middleware suite, used for   building complex robotic applications.
+Lidar
+(Light Detection and Ranging) | A remote sensing method that uses light in the form of   a pulsed laser to measure distances.
 Point Cloud | A set of data points in space, often produced by 3D   scanners like Lidar, representing a physical object or space.
 Ubuntu | An open-source operating system based on Linux, known   for its stability and widespread use in various computing environments.
 User | An individual or a system that interacts with the   software application, in this context, the personnel or systems engaging with   the fire engine navigation system.
@@ -48,13 +51,10 @@ Actor | In software and system engineering, an actor   represents an entity that
 Agent | In the context of AI and machine learning,   particularly in reinforcement learning, an agent is an entity that makes   decisions based on observations from the environment, seeking to achieve   certain goals.
 Python | A high-level, interpreted programming language known   for its simplicity and readability, widely used in software development,   including AI and machine learning applications.
 
-
-
 <!--EndFragment-->
 </body>
 
 </html>
-
 
 ### 2.2 User Characteristics
 
