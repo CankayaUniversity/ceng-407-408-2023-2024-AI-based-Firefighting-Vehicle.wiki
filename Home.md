@@ -1,4 +1,4 @@
-# Welcome to the AI-based Firefighting Vehicle Project Wiki Page ### 🚒
+# 🚒 Welcome to the AI-based Firefighting Vehicle Project Wiki Page  🚒
 
 ## Project Description 
 
