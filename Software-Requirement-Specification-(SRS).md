@@ -135,7 +135,43 @@ and AI performance monitoring.
 
 ### 3.2.1 Template for Describing Functional Requirements
 
+For each functional requirement of the AI-driven fire engine navigation system, the following template will be used:
+
+Requirement Name: A clear and concise name for the requirement.
+
+Description: A detailed description of the requirement, explaining what it entails and its purpose within the system.
+
+Priority: The level of importance of the requirement (e.g., High, Medium, Low).
+
+Inputs: Any inputs required for the requirement to function (e.g., data types, user actions).
+
+Processing Steps: A step-by-step breakdown of how the requirement will be processed within the system.
+
+Outputs: The expected outputs or results from the requirement once processed (e.g., visual data, decision outcomes).
+
+Dependencies: Any other system components or requirements that this requirement depends on to function properly.
+
 ### 3.3 Non-Functional Requirements
+
+Performance: The system must process data and perform simulations in real-time, maintaining high responsiveness and accuracy in AI-driven navigation.
+
+Reliability: The system should function consistently under varying conditions, providing stable and dependable AI navigation capabilities.
+
+Usability: The user interface and overall system design should be user-friendly, allowing easy navigation and interaction for users of varying technical backgrounds.
+
+Scalability: The system should be scalable, capable of handling increased loads, and adaptable to various urban environments and emergency scenarios.
+
+Maintainability: The system should be easy to maintain and update, with clear documentation and modular design for future enhancements.
+
+Security: Data security measures must be in place to protect sensitive information processed by the system, including user data and simulation results.
+
+Compatibility: The system must be compatible with the necessary hardware and software environments, ensuring seamless integration and operation.
+
+Portability: The design should allow for the potential portability of AI strategies from the simulated environment to real-world applications.
+
+Compliance: The system should comply with relevant legal and ethical standards, particularly concerning data handling and AI deployments.
+
+Accessibility: The system should be accessible to users with different abilities, incorporating design considerations for broader user inclusivity.
 
 ## 4.Analysis-UML
 
@@ -155,5 +191,6 @@ and AI performance monitoring.
 
 # 6.References or Resources Used
 
+[Advance your robot autonomy with ROS 2 and Unity](https://blog.unity.com/engine-platform/advance-your-robot-autonomy-with-ros-2-and-unity)
 
-
+[ROS2Learn: a reinforcement learning framework for ROS 2](https://ar5iv.labs.arxiv.org/html/1903.06282)
