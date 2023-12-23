@@ -177,7 +177,7 @@ Accessibility: The system should be accessible to users with different abilities
 
 ### 4.1 Use Cases
 
-### 4.1.1 Draw a Use Case Diagram
+### 4.1.1 Use Case Diagram
 
 ### 4.1.2 Describe Use Cases
 
