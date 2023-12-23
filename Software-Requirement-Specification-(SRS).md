@@ -183,7 +183,7 @@ Accessibility: The system should be accessible to users with different abilities
 
 ### 4.2 Functional Modeling (DFD)
 
-### 4.2.1 Draw DFD Diagrams (Level-0, Level-1, Level-2)
+### 4.2.1 DFD Diagrams (Level-0, Level-1, Level-2)
 
 ###  4.2.2 Data Dictionary
 
