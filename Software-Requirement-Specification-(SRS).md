@@ -350,7 +350,6 @@ href="file:///C:\Users\esray\AppData\Local\Temp\msohtmlclip1\01\clip_colorscheme
   <w:LsdException Locked="false" Priority="39" QFormat="true" Name="TOC Heading"/>
  </w:LatentStyles>
 </xml><![endif]-->
-<style>
 <!--
  /* Font Definitions */
  @font-face
@@ -413,7 +412,6 @@ href="file:///C:\Users\esray\AppData\Local\Temp\msohtmlclip1\01\clip_colorscheme
 div.WordSection1
 	{page:WordSection1;}
 -->
-</style>
 <!--[if gte mso 10]>
 <style>
  /* Style Definitions */
