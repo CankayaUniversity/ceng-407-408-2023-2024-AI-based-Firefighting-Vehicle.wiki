@@ -187,7 +187,7 @@ Accessibility: The system should be accessible to users with different abilities
 
 ###  4.2.2 Data Dictionary
 
-# 5.Team Member Contributions
+# 5.Conclusion
 
 # 6.References or Resources Used
 
