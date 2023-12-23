@@ -47,6 +47,7 @@ Actor | In software and system engineering, an actor   represents an entity that
 Agent | In the context of AI and machine learning,   particularly in reinforcement learning, an agent is an entity that makes   decisions based on observations from the environment, seeking to achieve   certain goals.
 Python | A high-level, interpreted programming language known   for its simplicity and readability, widely used in software development,   including AI and machine learning applications.
 
+<!--EndFragment-->
 
 </body>
 
@@ -66,7 +67,31 @@ Adaptability: As the system involves a blend of advanced technologies, users sho
 
 ### 2.3 Overview of Functional Requirements
 
+AI-Driven Autonomous Navigation: The system must be able to autonomously navigate a fire truck through urban environments using reinforcement learning techniques.
+
+Real-Time Traffic Simulation: Utilize the Unity engine to simulate real-time, dynamic traffic scenarios, providing a realistic training environment for the AI model.
+
+Scalability and Upgradability: Design the system to be scalable for different urban environments and upgradable as new AI techniques and simulation technologies evolve.
+
+Reliable Communication Protocols: Establish reliable communication protocols between the Unity environment, ROS 2, and any other integrated systems or sensors, ensuring seamless data transfer and synchronization.
+
 ### 2.4 General Constraints and Assumptions
+Constraints:
+
+Hardware Limitations: The system's performance is subject to the capabilities of the hardware used for simulation and data processing, particularly for handling complex AI algorithms and high-resolution simulations in Unity.
+
+Software Compatibility: The integration of Unity with ROS 2 and other software tools must be compatible with the chosen Ubuntu operating system.
+Real-Time Processing: Achieving real-time data processing and decision-making within the simulation can be constrained by computational power and system optimization.
+
+Scalability Limits: The scalability of the system may be limited by technological and resource constraints, affecting its adaptability to different urban environments or more complex scenarios.
+
+Assumptions:
+
+User Proficiency: It is assumed that users interacting with the system will have a basic understanding of AI, Unity, and ROS 2.
+
+Availability of Data: The system assumes the availability of necessary data, including traffic patterns and Lidar sensor data, for effective simulation and training.
+
+Consistency in Simulation Environment: The simulation environment in Unity is assumed to consistently replicate real-world traffic conditions and scenarios for effective AI training.
 
 ## 3.Specific Requirements
 ### 3.1 Interface Requirements
