@@ -198,3 +198,7 @@ The conclusion of this project on AI-driven fire engine navigation highlights it
 [ROS2Learn: a reinforcement learning framework for ROS 2](https://ar5iv.labs.arxiv.org/html/1903.06282)
 
 [Unity ML-Agents](https://unity.com/products/machine-learning-agents)
+
+[Reinforcement Learning: A Survey](https://www.jair.org/index.php/jair/article/view/10166/24110)
+
+
