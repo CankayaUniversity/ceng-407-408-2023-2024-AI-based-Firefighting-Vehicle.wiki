@@ -53,7 +53,7 @@ Python | A high-level, interpreted programming language known   for its simplici
 
 ### 2.2 User Characteristics
 
-echnical Proficiency: Users are expected to have a basic understanding of AI and machine learning concepts, particularly in reinforcement learning, to effectively interact with the system.
+Technical Proficiency: Users are expected to have a basic understanding of AI and machine learning concepts, particularly in reinforcement learning, to effectively interact with the system.
 
 Familiarity with Simulation Tools: Users should be comfortable working with simulation environments, especially those familiar with Unity for real-time simulations.
 
