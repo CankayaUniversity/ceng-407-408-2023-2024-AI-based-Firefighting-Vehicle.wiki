@@ -262,7 +262,7 @@ Exceptions |    Unexpected road closures
 Field | Description
 -- | --
  Use Case Number  | Use Case 6
-Use Case Name |  The AI agent must dynamically adjust its path in real-time upon encountering unexpected obstacles to maintain safety and continue towards its destination.
+Use Case Name | Reactive Navigation to Sudden Obstacles
 Actor  |  Autonomous Agent
 Description |  The AI agent must dynamically adjust its path in real-time upon encountering unexpected obstacles to maintain safety and continue towards its destination.
 Precondition |   Agent en route to fire
@@ -278,13 +278,29 @@ Exceptions |    Sensor blind spots, delayed obstacle detection
 Field | Description
 -- | --
  Use Case Number  | Use Case 7
-Use Case Name |  The AI agent must dynamically adjust its path in real-time upon encountering unexpected obstacles to maintain safety and continue towards its destination.
+Use Case Name |  Integration with Real-World Mapping Systems
 Actor  |  Autonomous Agent
-Description |  The AI agent must dynamically adjust its path in real-time upon encountering unexpected obstacles to maintain safety and continue towards its destination.
-Precondition |   Agent en route to fire
-Scenario | Sudden obstacle detected, Agent recalculates route dynamically
-Postcondition |    Obstacle avoided, route readjusted
-Exceptions |    Sensor blind spots, delayed obstacle detection
+Description | Testing and ensuring that the simulated environment can integrate with real geographic data to accurately reflect real-world locations and enhance training fidelity.
+Precondition |    Simulated environment ready
+Scenario | Integrator tests compatibility with real-world mapping systems, aligns simulation data with real geography
+Postcondition |    Simulation accurately reflects real-world locations
+Exceptions |    Misalignment issues, geographic data discrepancies
+
+ 
+<!--EndFragment-->
+
+<!--StartFragment-->
+
+Field | Description
+-- | --
+ Use Case Number  | Use Case 8
+Use Case Name |  Lidar-Based Distance Measurement for Emergency Navigation
+Actor  |  Autonomous Agent
+Description | The AI agent uses its Lidar sensor to measure distances and detect the proximity of objects while navigating to an emergency. This functionality is crucial for avoiding collisions and determining the best path in real-time.
+Precondition |    The agent is activated, and the Lidar sensor is operational.
+Scenario | 1. The agent receives a navigation request. 2. Lidar sensor initiates scanning. 3. Distance and proximity data are collected. 4. The agent processes this data to navigate safely.
+Postcondition |    The agent successfully avoids obstacles and reaches the destination without incident.
+Exceptions |   Lidar sensor failure, inaccurate data due to environmental factors (e.g., smoke, heavy rain).
 
  
 <!--EndFragment-->
