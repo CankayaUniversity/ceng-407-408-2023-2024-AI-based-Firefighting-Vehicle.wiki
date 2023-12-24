@@ -186,7 +186,7 @@ Use Case Name | Autonomous Navigation to Fire
 Actor  | Autonomous Agent
 Description | The AI agent autonomously navigates to the location of a fire within the simulated city environment, using reinforcement learning to choose the best path without deviating from its lane and adhering to traffic rules.
 Precondition |   Simulation running, fire location identified.
-Scenario | Agent receives fire alert, calculates optimal route avoiding traffic, navigates to location.
+Scenario | Agent receives fire alert, calculates optimal route, navigates to location.
 Postcondition |  Agent arrives at fire location.
 Exceptions |   Route blocked, sensor malfunction.
 
