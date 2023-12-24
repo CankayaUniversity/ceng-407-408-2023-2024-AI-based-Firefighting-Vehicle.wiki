@@ -5,6 +5,8 @@
 The effectiveness of emergency responses has a critical role in providing fast and reliable fire services. Especially in heavy urban traffic, fire trucks must reach fire scenes quickly and safely for life-saving interventions. This study presents a literature review of a simulation project that uses the Unity game engine and applies reinforcement learning (RL) techniques. The simulation focuses on the adaptive and rational response of fire trucks to various dynamics in traffic. It focuses on how these vehicles can effectively navigate in traffic.
 
 ## Documents
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AI-based-Firefighting-Vehicle/assets/105132538/a9a476db-80b8-49f0-a096-776ced13641c)
+
 * [Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AI-based-Firefighting-Vehicle/blob/main/documents/Work%20Plan.xlsx)
 
 * [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AI-based-Firefighting-Vehicle/wiki/Literature-Review)
