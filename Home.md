@@ -25,7 +25,7 @@ The effectiveness of emergency responses has a critical role in providing fast a
 | Ceren ERDOĞAN       | 201911401    |
 | Şeyma SERT      |201911055    |
 | Esra  YALÇIN     | 201911069    |
-| Ömer Faruk YILDIRIM   | 202011062    |    
+| Ömer Faruk YILDIRIM   | 202011062    |  [ylScarred](https://github.com/ylScarred)    
 | Efekan KARAKOÇ   | 201911208 |  [Efekandev](https://github.com/efekandev)
 
 ## Advisor
