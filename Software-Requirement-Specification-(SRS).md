@@ -305,6 +305,36 @@ Exceptions |   Lidar sensor failure, inaccurate data due to environmental factor
  
 <!--EndFragment-->
 
+<!--StartFragment-->
+
+Field | Description
+-- | --
+ Use Case Number  | Use Case 9
+Use Case Name | Advanced Sensor Integration for Obstacle Detection and Analysis
+Actor  |   AI Agent
+Description |  This scenario details the AI agent's process of detecting environmental obstacles using advanced sensors (e.g., Lidar, infrared) and calculating a safe path based on this information. The agent processes environmental data in real-time and uses a complex decision tree to determine the optimal route, including detailed analysis of the size, location, and potential impact of obstacles.
+Precondition |    AI agent active, sensors operational.
+Scenario | 1. Agent collects sensor data. 2. Data processed through predetermined algorithms. 3. Optimal route calculated and applied.
+Postcondition |    Agent safely navigates around detected obstacles.
+Exceptions |    Sensor malfunctions, data processing errors.
+ 
+<!--EndFragment-->
+
+<!--StartFragment-->
+
+Field | Description
+-- | --
+ Use Case Number  | Use Case 10
+Use Case Name | Iterative Learning on Encountered Challenges
+Actor  |   AI Agent
+Description |  The AI agent applies an iterative learning process to each challenge encountered. In each new scenario, the agent improves its decisions based on past experiences using its algorithm (e.g., Q-learning or Deep Q Networks). This process involves analyzing the relationship between each decision and its outcome and optimizing its strategy for similar future situations.
+Precondition |  AI agent encounters various challenges.
+Scenario | 1. Agent records encountered challenges. 2. Learning process occurs after each event. 3. Agent improves its strategy for future similar situations.
+Postcondition |  Enhanced decision-making ability of the AI agent.
+Exceptions |  Situations where the algorithm falls short, insufficient training data.
+ 
+<!--EndFragment-->
+
 ### 4.1.1 Use Case Diagram
 
 ### 4.1.2 Describe Use Cases
