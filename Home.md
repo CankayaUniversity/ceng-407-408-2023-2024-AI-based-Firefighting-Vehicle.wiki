@@ -22,7 +22,7 @@ The effectiveness of emergency responses has a critical role in providing fast a
 
 | Team Members | Student Numbers |  Github |
 | ------------ | ---- | ---- |
-| Ceren ERDOĞAN       | 201911401    |
+| Ceren ERDOĞAN       | 201911401    | [cernerdgn](https://github.com/cernerdgn)
 | Şeyma SERT      |201911055    |  [seymasert](https://github.com/seymasert)
 | Esra  YALÇIN     | 201911069    |
 | Ömer Faruk YILDIRIM   | 202011062    |  [ylScarred](https://github.com/ylScarred)    
