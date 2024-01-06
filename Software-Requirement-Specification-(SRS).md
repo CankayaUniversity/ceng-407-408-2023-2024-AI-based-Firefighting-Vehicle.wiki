@@ -6,28 +6,16 @@
 This Software Requirements Specification (SRS) document is crafted to serve as a detailed guide for the development of an AI-driven fire engine autonomous control system, leveraging the Unity game engine and ROS 2. The primary aim of this document is to lay out a clear and concise framework that encompasses all technical and functional aspects of the system. It will cover the application of reinforcement learning (RL) techniques for autonomous control in a simulated environment, ensuring that every stage from design to implementation is well-defined. The document will act as a reference point for the development team, ensuring that the project adheres to its core objectives while navigating the complexities involved in integrating advanced simulation technologies with AI algorithms.
 
 ### 1.2 Scope of The Project
-The project is focused on developing an AI-driven fire engine autonomous control system within the Unity environment. A significant component of this undertaking involves utilizing reinforcement learning for autonomous control decision-making, tailored to navigate effectively through urban traffic scenarios. This system will be trained in a simulated environment, with a particular emphasis on learning to respond to various traffic conditions and reaching fire scenes efficiently and safely.The integration of Unity and ROS 2 forms a cornerstone of this project. Unity will provide the simulation platform, offering a realistic representation of urban environments and traffic situations. ROS 2, on the other hand, will be instrumental in processing virtual Lidar data. This data is crucial for the AI’s perception system, enabling it to understand and interact accurately with the simulated environment.
-
-A critical aspect of the project is the generation and visualization of point cloud data using ROS 2. This process will provide the necessary environmental details for the AI model, enhancing the realism of the simulation and the effectiveness of the training.
-
-Lastly, the project will be developed on the Ubuntu operating system. This choice is driven by Ubuntu's compatibility with both Unity and ROS 2, ensuring a stable and reliable development environment for the complex integration of these technologies.
-
-In summary, the project aims to combine advanced AI autonomous control strategies with a high-fidelity simulation environment to develop a next-generation fire engine autonomous control system. This system not only has the potential to enhance the effectiveness of emergency response in urban settings but also sets the stage for future innovations in autonomous vehicle technology.
+This project is centered around creating an advanced AI-driven fire engine control system in the Unity environment, utilizing reinforcement learning for effective autonomous decision-making. The focus is on training the system in a simulated environment to respond to emergency scenarios with precision and safety. Unity offers a realistic simulation platform, while ROS 2 is used for processing vital Lidar data, enhancing the AI's perception capabilities. The project also involves generating and visualizing detailed point cloud data through ROS 2, adding to the realism and effectiveness of the AI's training. Developed on the Ubuntu operating system, the project combines  
+ 
+AI autonomous control strategies with a high-fidelity simulation environment, aiming to significantly improve emergency response in urban settings and advance autonomous vehicle technology. 
 
 
 ## 2. General Description
 
-Simulation Environment: Utilizing Unity, the project will create a detailed simulation of urban traffic scenarios where the AI model can be trained and tested.
+The project involves developing an AI-driven fire engine control system in Unity, focusing on autonomous navigation in emergency scenarios. The simulation environment in Unity will create detailed settings for the AI to learn and adapt. Key to this system is reinforcement learning, enabling the AI to navigate and respond to various emergency situations effectively. Integration with ROS 2 will facilitate the processing and visualization of Lidar-generated point cloud data, enhancing the AI's environmental perception. 
 
-AI Navigation: The core of the project is to develop an AI model that uses reinforcement learning to navigate a fire truck through simulated traffic, learning from each scenario to improve its decision-making.
-
-Lidar Data Integration: Incorporating ROS 2, the project will process and visualize point cloud data generated from virtual Lidar sensors, providing critical environmental insights for the AI.
-
-User Interaction: The system will include interfaces for users to interact with the simulation, observe AI performance, and adjust training scenarios.
-
-Real-World Application: The project aims to develop strategies and techniques that are transferable to real-world fire engine navigation, considering the constraints and dynamics of actual traffic environments.
-
-Technical Framework: Developed on Ubuntu, the project ensures compatibility and efficiency in integrating Unity and ROS 2 for simulation and data processing.
+User interfaces will be included for interaction, performance observation, and training scenario adjustments. The project, developed on Ubuntu, aims to establish strategies applicable to real-world emergency response, ensuring seamless integration of Unity and ROS 2 for effective simulation and data handling.
 
 ### 2.1 Glossary
 
@@ -53,125 +41,121 @@ Python | A high-level, interpreted programming language known   for its simplici
 
 ### 2.2 User Characteristics
 
-Technical Proficiency: Users are expected to have a basic understanding of AI and machine learning concepts, particularly in reinforcement learning, to effectively interact with the system.
+Technical Proficiency: Users are expected to have a basic understanding of AI and machine learning concepts, particularly in reinforcement learning, to effectively interact with the system. 
 
-Familiarity with Simulation Tools: Users should be comfortable working with simulation environments, especially those familiar with Unity for real-time simulations.
+Familiarity with Simulation Tools: Users should be comfortable working with simulation environments, especially those familiar with Unity for real-time simulations. 
 
-Understanding of Robotics Concepts: Knowledge of robotics, particularly familiarity with ROS (Robot Operating System), is beneficial for users, especially when dealing with point cloud data and Lidar information.
+Understanding of Robotics Concepts: Knowledge of robotics, particularly familiarity with ROS (Robot Operating System), is beneficial for users, especially when dealing with point cloud data and Lidar information. 
 
-Problem-Solving Skills: Users should possess strong analytical and problem-solving skills to interpret the system's outputs and make informed decisions during simulations.
+Problem-Solving Skills: Users should possess strong analytical and problem-solving skills to interpret the system's outputs and make informed decisions during simulations. 
 
-Adaptability: As the system involves a blend of advanced technologies, users should be adaptable and open to learning new tools and interfaces.
+Adaptability: As the system involves a blend of advanced technologies, users should be adaptable and open to learning new tools and interfaces. 
 
 ### 2.3 Overview of Functional Requirements
 
-AI-Driven Autonomous Navigation: The system must be able to autonomously navigate a fire truck through urban environments using reinforcement learning techniques.
+AI-Driven Autonomous Navigation: The system must be able to autonomously navigate a fire truck through urban environments using reinforcement learning techniques. 
 
-Real-Time Traffic Simulation: Utilize the Unity engine to simulate real-time, dynamic traffic scenarios, providing a realistic training environment for the AI model.
+Scalability and Upgradability: Design the system to be scalable for different urban environments and upgradable as new AI techniques and simulation technologies evolve. 
 
-Scalability and Upgradability: Design the system to be scalable for different urban environments and upgradable as new AI techniques and simulation technologies evolve.
-
-Reliable Communication Protocols: Establish reliable communication protocols between the Unity environment, ROS 2, and any other integrated systems or sensors, ensuring seamless data transfer and synchronization.
+Reliable Communication Protocols: Establish reliable communication protocols between the Unity environment, ROS 2, and any other integrated systems or sensors, ensuring seamless data transfer and synchronization. 
 
 ### 2.4 General Constraints and Assumptions
 Constraints:
 
-Hardware Limitations: The system's performance is subject to the capabilities of the hardware used for simulation and data processing, particularly for handling complex AI algorithms and high-resolution simulations in Unity.
+Hardware Limitations: The system's performance is subject to the capabilities of the hardware used for simulation and data processing, particularly for handling complex AI algorithms and high-resolution simulations in Unity. 
 
-Software Compatibility: The integration of Unity with ROS 2 and other software tools must be compatible with the chosen Ubuntu operating system.
-Real-Time Processing: Achieving real-time data processing and decision-making within the simulation can be constrained by computational power and system optimization.
+Software Compatibility: The integration of Unity with ROS 2 and other software tools must be compatible with the chosen Ubuntu operating system. Real-Time Processing: Achieving real-time data processing and decision-making within the simulation can be constrained by computational power and system optimization. 
 
-Scalability Limits: The scalability of the system may be limited by technological and resource constraints, affecting its adaptability to different urban environments or more complex scenarios.
+Scalability Limits: The scalability of the system may be limited by technological and resource constraints, affecting its adaptability to different urban environments or more complex scenarios. 
+ 
+Assumptions: 
 
-Assumptions:
+User Proficiency: It is assumed that users interacting with the system will have a basic understanding of AI, Unity, and ROS 2. 
 
-User Proficiency: It is assumed that users interacting with the system will have a basic understanding of AI, Unity, and ROS 2.
+Availability of Data: The system assumes the availability of necessary data, including traffic patterns and Lidar sensor data, for effective simulation and training. 
 
-Availability of Data: The system assumes the availability of necessary data, including traffic patterns and Lidar sensor data, for effective simulation and training.
-
-Consistency in Simulation Environment: The simulation environment in Unity is assumed to consistently replicate real-world traffic conditions and scenarios for effective AI training.
+Consistency in Simulation Environment: The simulation environment in Unity is assumed to consistently replicate real-world traffic conditions and scenarios for effective AI training. 
 
 ## 3.Specific Requirements
 ### 3.1 Interface Requirements
 
 ### 3.1.1 User Interface
 
-Real-Time Data Visualization: Implement features for real-time visualization of the simulation, including the movement of the fire truck, traffic conditions, and Lidar-generated point cloud data.
+Real-Time Data Visualization: Implement features for real-time visualization of the simulation, including the movement of the fire truck and Lidar-generated point cloud data. 
 
-Performance Metrics Dashboard: A dashboard displaying key performance metrics such as response time, route efficiency, and compliance with neural networks and algorithms, allowing users to assess the AI's performance.
+Performance Metrics Dashboard: A dashboard displaying key performance metrics such as response time, route efficiency, and compliance with neural networks and algorithms, allowing users to assess the AI's performance. 
 
 ### 3.1.2 Hardware Interface
 
-Computing Power: Adequate computing power is required to handle the AI algorithms, Unity simulations, and ROS 2 data processing, which may involve high-performance CPUs and GPUs.
+Computing Power: Adequate computing power is required to handle the AI algorithms, Unity simulations, and ROS 2 data processing, which may involve high-performance CPUs and GPUs. 
+ 
+Sensor Integration: Compatibility with virtual and, potentially, real Lidar sensors for gathering environmental data within the simulation and in real-world testing scenarios. 
 
-Sensor Integration: Compatibility with virtual and, potentially, real Lidar sensors for gathering environmental data within the simulation and in real-world testing scenarios.
+Network Capabilities: Adequate network hardware to ensure stable and fast data transfer, especially important for real-time simulations and cloud-based data processing. 
 
-Network Capabilities: Adequate network hardware to ensure stable and fast data transfer, especially important for real-time simulations and cloud-based data processing.
-
-Peripheral Support: Support for various peripherals such as monitors for visualization, input devices (keyboard, mouse), 
+Peripheral Support: Support for various peripherals such as monitors for visualization, input devices (keyboard, mouse).
 
 ### 3.1.3 Software Interface
 
-Unity Engine Compatibility: Ensure compatibility with the latest or most stable version of the Unity engine for creating and running the simulations.
+Unity Engine Compatibility: Ensure compatibility with the latest or most stable version of the Unity engine for creating and running the simulations. 
 
-ROS 2 Integration: Seamless integration with ROS 2 for handling Lidar data and point cloud processing.
+ROS 2 Integration: Seamless integration with ROS 2 for handling Lidar data and point cloud processing. 
 
-AI and Machine Learning Libraries: Incorporation of necessary AI and machine learning libraries, particularly those relevant to reinforcement learning.
-
-Operating System Support: Ensure system compatibility with the Ubuntu operating system, including necessary drivers and software dependencies.
+AI and Machine Learning Libraries: Incorporation of necessary AI and machine learning libraries, particularly those relevant to reinforcement learning. 
+ 
+Operating System Support: Ensure system compatibility with the Ubuntu operating system, including necessary drivers and software dependencies. 
 
 ### 3.1.4 Communication Interfaces
 
-Data Transfer Protocols: Establish robust data transfer protocols for the seamless flow of information between Unity, ROS 2, and any other integrated systems.
+Data Transfer Protocols: Establish robust data transfer protocols for the seamless flow of information between Unity, ROS 2, and any other integrated systems. 
 
-API Integration: Develop or integrate APIs (Application Programming Interfaces) for efficient communication between different software components and external data sources.
+API Integration: Develop or integrate APIs (Application Programming Interfaces) for efficient communication between different software components and external data sources. 
 
-Security Protocols: Implement secure communication protocols to protect data integrity and privacy, especially when transferring data over networks.
+Security Protocols: Implement secure communication protocols to protect data integrity and privacy, especially when transferring data over networks. 
 
-Real-Time Communication Support: Ensure that communication interfaces can handle real-time data exchange with minimal latency for effective simulation 
-and AI performance monitoring.
+Real-Time Communication Support: Ensure that communication interfaces can handle real-time data exchange with minimal latency for effective simulation and AI performance monitoring. 
 
 ### 3.2 Detailed Description of Functional Requirements
 
 ### 3.2.1 Template for Describing Functional Requirements
 
-For each functional requirement of the AI-driven fire engine navigation system, the following template will be used:
+For each functional requirement of the AI-driven fire engine navigation system, the following template will be used: 
 
-Requirement Name: A clear and concise name for the requirement.
+Requirement Name: A clear and concise name for the requirement. 
 
-Description: A detailed description of the requirement, explaining what it entails and its purpose within the system.
+Description: A detailed description of the requirement, explaining what it entails and its purpose within the system. 
 
-Priority: The level of importance of the requirement (e.g., High, Medium, Low).
+Priority: The level of importance of the requirement (e.g., High, Medium, Low). 
 
-Inputs: Any inputs required for the requirement to function (e.g., data types, user actions).
+Inputs: Any inputs required for the requirement to function (e.g., data types, user actions). 
 
-Processing Steps: A step-by-step breakdown of how the requirement will be processed within the system.
+Processing Steps: A step-by-step breakdown of how the requirement will be processed within the system. 
 
-Outputs: The expected outputs or results from the requirement once processed (e.g., visual data, decision outcomes).
+Outputs: The expected outputs or results from the requirement once processed (e.g., visual data, decision outcomes). 
 
-Dependencies: Any other system components or requirements that this requirement depends on to function properly.
+Dependencies: Any other system components or requirements that this requirement depends on to function properly. 
 
 ### 3.3 Non-Functional Requirements
 
-Performance: The system must process data and perform simulations in real-time, maintaining high responsiveness and accuracy in AI-driven navigation.
+Performance: The system must process data and perform simulations in real-time, maintaining high responsiveness and accuracy in AI-driven navigation. 
 
-Reliability: The system should function consistently under varying conditions, providing stable and dependable AI navigation capabilities.
+Reliability: The system should function consistently under varying conditions, providing stable and dependable AI navigation capabilities. 
 
-Usability: The user interface and overall system design should be user-friendly, allowing easy navigation and interaction for users of varying technical backgrounds.
+Usability: The user interface and overall system design should be user-friendly, allowing easy navigation and interaction for users of varying technical backgrounds. 
 
-Scalability: The system should be scalable, capable of handling increased loads, and adaptable to various urban environments and emergency scenarios.
+Scalability: The system should be scalable, capable of handling increased loads, and adaptable to various urban environments and emergency scenarios. 
 
-Maintainability: The system should be easy to maintain and update, with clear documentation and modular design for future enhancements.
+Maintainability: The system should be easy to maintain and update, with clear documentation and modular design for future enhancements. 
 
-Security: Data security measures must be in place to protect sensitive information processed by the system, including user data and simulation results.
+Security: Data security measures must be in place to protect sensitive information processed by the system, including user data and simulation results. 
 
-Compatibility: The system must be compatible with the necessary hardware and software environments, ensuring seamless integration and operation.
+Compatibility: The system must be compatible with the necessary hardware and software environments, ensuring seamless integration and operation. 
 
-Portability: The design should allow for the potential portability of AI strategies from the simulated environment to real-world applications.
+Portability: The design should allow for the potential portability of AI strategies from the simulated environment to real-world applications. 
 
-Compliance: The system should comply with relevant legal and ethical standards, particularly concerning data handling and AI deployments.
+Compliance: The system should comply with relevant legal and ethical standards, particularly concerning data handling and AI deployments. 
 
-Accessibility: The system should be accessible to users with different abilities, incorporating design considerations for broader user inclusivity.
+Accessibility: The system should be accessible to users with different abilities, incorporating design considerations for broader user inclusivity. 
 
 ## 4.Analysis-UML
 
