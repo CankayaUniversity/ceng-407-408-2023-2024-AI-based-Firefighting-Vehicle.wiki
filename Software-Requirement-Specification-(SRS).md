@@ -160,6 +160,11 @@ Accessibility: The system should be accessible to users with different abilities
 ## 4.Analysis-UML
 
 ### 4.1 Use Cases
+### 4.1.1 Use Case Diagram
+![5cba8ca1-88c4-49e3-b889-a0050f04d03d](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AI-based-Firefighting-Vehicle/assets/77932702/b6221dc7-79e7-4551-9a9c-f3d1b7466fa0)
+![73b8326a-dd8b-4b36-bdc6-a75ef485603f](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AI-based-Firefighting-Vehicle/assets/77932702/20623876-78ca-4068-80ee-f8eddb24fe6b)
+![094cc3b9-30a9-4cb9-88ed-1805f4e68a8e](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AI-based-Firefighting-Vehicle/assets/77932702/1c85a3d2-74b0-428e-9758-eec542df8385)
+### 4.1.2 Describe Use Cases
 
 <!--StartFragment-->
 
@@ -319,13 +324,16 @@ Exceptions |  Situations where the algorithm falls short, insufficient training 
  
 <!--EndFragment-->
 
-### 4.1.1 Use Case Diagram
-
-### 4.1.2 Describe Use Cases
 
 ### 4.2 Functional Modeling (DFD)
 
-### 4.2.1 DFD Diagrams (Level-0, Level-1, Level-2)
+### 4.2.1 DFD Diagrams
+### Level-0 Diagram
+
+![Resim1](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AI-based-Firefighting-Vehicle/assets/77932702/45655429-cd0c-47e4-a1e0-39949a9ed74d)
+### Level-1 Diagram
+
+<img width="700" alt="Resim3" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AI-based-Firefighting-Vehicle/assets/77932702/f27c10c4-7a87-4b3a-a13f-d2c6dbc2f04d">
 
 ###  4.2.2 Data Dictionary
 
