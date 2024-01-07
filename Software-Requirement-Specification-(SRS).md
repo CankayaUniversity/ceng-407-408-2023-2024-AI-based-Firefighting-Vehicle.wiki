@@ -200,7 +200,7 @@ Field | Description
  Use Case Number  | Use Case 3
 Use Case Name |  Reinforcement Learning Adaptation
 Actor  | AI System
-Description | The system utilizes reinforcement learning to adapt the agent's navigation strategies in response to dynamic traffic patterns and urban layouts, improving its decision-making over time.
+Description |  The system utilizes reinforcement learning to adapt the agent's navigation strategies in response to dynamic urban layouts, improving its decision-making over time.
 Precondition |  Initial learning parameters set
 Scenario | Agent learns and adapts behavior
 Postcondition |   Improved navigation efficiency
@@ -232,9 +232,9 @@ Field | Description
  Use Case Number  | Use Case 5
 Use Case Name |   Emergency Route Optimization
 Actor  | Autonomous Agent
-Description |  This use case ensures the AI system can process current traffic conditions to find the most efficient path to the emergency, taking into account various road factors.
-Precondition |   Fire reported, traffic data updated
-Scenario | Agent computes fastest safe route, navigates to fire avoiding congestion
+Description |  This use case finds the most efficient path to the emergency by observing the various paths of the AI system.
+Precondition |   Fire reported
+Scenario |Agent computes fastest safe route
 Postcondition |   Optimal path taken, fire reached promptly
 Exceptions |    Unexpected road closures
 
