@@ -19,7 +19,6 @@ The effectiveness of emergency responses has a critical role in providing fast a
 
 * [Project Website](http://www.aibasedfirefighting.site/)
 
-* [Project Report]
 
 ## Team Members
 
