@@ -26,7 +26,7 @@ The effectiveness of emergency responses has a critical role in providing fast a
 
 * [Test Results](http://www.aibasedfirefighting.site/)
 
-* [Ceng 408 Project Report PDF](http://www.aibasedfirefighting.site/)
+* [Ceng 408 Project Report PDF](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AI-based-Firefighting-Vehicle/wiki/Ceng-408-Project-Report)
 
 * [Ceng 408 Project Poster](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AI-based-Firefighting-Vehicle/blob/main/AI-based%20Firefighting%20Vehicle%20Poster.pdf)
 
