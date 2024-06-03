@@ -1,1 +1,1 @@
-[AI-Based Firefighting Vehicle Project Report (Updated) (2).pdf](https://github.com/user-attachments/files/15539086/AI-Based.Firefighting.Vehicle.Project.Report.Updated.2.pdf)
+[AI-Based Firefighting Vehicle Project Report.pdf](https://github.com/user-attachments/files/15539087/AI-Based.Firefighting.Vehicle.Project.Report.pdf)
