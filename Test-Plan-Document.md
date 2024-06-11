@@ -7130,3 +7130,19 @@ UI.RLA.06 | 3.3 | Low | Evaluate the algorithm's   impact on energy efficiency a
 </body>
 
 </html>
+
+| 7.7                                               | UI.UB.01                                                             |
+|---------------------------------------------------|----------------------------------------------------------------------|
+| TC_ID                                             | UI.UB.01                                                             |
+| Purpose                                           | Ensure the simulation works properly on the Ubuntu operating system. |
+| Requirements                                      | 3.6                                                                  |
+| Priority                                          | High                                                                 |
+| Estimated Time Needed                             | 10 Minutes                                                           |
+| Dependency                                        | Installation of Ubuntu and necessary dependencies                    |
+| Setup                                             | Start the Ubuntu operating system                                    |
+| Procedure                                         | [A01] Run the simulation on Ubuntu.                                  |
+| [A02] Observe that the simulation works properly. |                                                                      |
+| [A03] Record performance data.                    |                                                                      |
+| [A04] Evaluate the results.                       |                                                                      |
+| Cleanup                                           | Stop the simulation and back up the data                             |
+
