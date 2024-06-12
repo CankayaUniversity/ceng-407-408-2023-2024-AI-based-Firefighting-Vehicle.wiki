@@ -36,15 +36,15 @@ The ability of the AI agent to acquire and process Lidar data to create accurate
 
 The system's capability to respond to emergency scenarios efficiently, prioritizing the fastest and safest routes to the fire scene.
 
-## 2.4 Reinforcement Learning Adaptation (RLA)
+## Reinforcement Learning Adaptation (RLA)
 
 The effectiveness of the reinforcement learning algorithms in adapting the fire truck's navigation strategies based on dynamic urban layouts and traffic conditions.
 
-## 2.5 Performance Metrics Dashboard (PMD)
+##  Performance Metrics Dashboard (PMD)
 
 The functionality of the dashboard to display key performance metrics such as response time, route efficiency, and compliance with traffic rules, allowing users to assess the AI's performance.
 
-## 2.6 Real-Time Data Visualization (RTDV)
+## Real-Time Data Visualization (RTDV)
 
 The ability to visualize the fire truck's movement and Lidar-generated point cloud data in real-time within the simulation environment.
 
