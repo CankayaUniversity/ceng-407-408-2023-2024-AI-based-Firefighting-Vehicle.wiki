@@ -19,7 +19,7 @@ The scope of this document includes the development and implementation of an aut
 ## Terminology
 
 # 
-<img width="511" alt="image" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AI-based-Firefighting-Vehicle/assets/77932702/26f99443-23c4-4dd6-aa81-f248fe647d50">
+<img width="800" alt="image" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AI-based-Firefighting-Vehicle/assets/77932702/26f99443-23c4-4dd6-aa81-f248fe647d50">
 
 
 # FEATURES TO BE TESTED
