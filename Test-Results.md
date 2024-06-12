@@ -14,7 +14,7 @@
 | UI.LDA.05 |Medium     |Pass    |Lidar data was collected and compared under night and day conditions.|
 | UI.LDA.06 |Low    |Pass    |The accuracy of Lidar data for moving and stationary objects was tested.|
 | UI.RLA.01 |Medium     |Pass    |The reinforcement learning algorithm adapted navigation strategies according to environmental conditions.|
-| UI.RLA.02  |Medium     |Pass    |The reinforcement learning algorithm adapted navigation strategies according to environmental conditions.|
+| UI.RLA.02  |Medium     |Pass    |The reinforcement learning algorithm was tested with new learning scenarios.|
 | UI.RLA.03 |High     |Pass    |The algorithm's retraining and adaptation process was evaluated according to changing conditions.|
 | UI.RLA.04  |High      |Pass    |The algorithm's performance was tested on different road types (urban, highway, rural).|
 | UI.RLA.05  |Medium     |Pass    |The algorithm's performance and coordination ability against multiple agents were examined.|
