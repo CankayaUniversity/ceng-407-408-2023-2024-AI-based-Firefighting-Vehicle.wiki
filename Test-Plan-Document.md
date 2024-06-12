@@ -10,7 +10,7 @@
 
 ## Overview
 
-This project will test the effectiveness of an AI-driven fire engine autonomous control system developed using the Unity game engine and ROS 2. The focus will be on reinforcement learning (RL) techniques applied to navigate fire trucks through urban environments efficiently and safely.
+This project will test the effectiveness of an AI-driven fire engine autonomous control system developed using the Unity game engine and ROS The focus will be on reinforcement learning (RL) techniques applied to navigate fire trucks through urban environments efficiently and safely.
 
 ## Scope
 
