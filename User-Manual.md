@@ -31,11 +31,11 @@ This user manual provides detailed information on the installation and usage of 
 
 ### Step 2: Install ROS 2
 1. Open a terminal and install ROS 2 using the following commands:
-<img width="454" alt="image" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AI-based-Firefighting-Vehicle/assets/77932702/e0e17180-fc72-409e-8b86-64c9d859068a">
+<img width="394" alt="image" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AI-based-Firefighting-Vehicle/assets/77932702/58486cc2-0e3e-4e1b-880c-950a93a9df32">
 
 
 2. Set up ROS 2 environment variables:
-<img width="454" alt="image" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AI-based-Firefighting-Vehicle/assets/77932702/6a90630b-9460-49a1-80c1-9863bfcaa77e">
+<img width="339" alt="image" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AI-based-Firefighting-Vehicle/assets/77932702/47545b5f-d93b-43ec-9533-5dfdff18e544">
 
 
 ### Step 3: Install Visual Studio
