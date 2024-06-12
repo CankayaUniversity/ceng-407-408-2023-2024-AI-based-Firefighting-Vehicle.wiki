@@ -40,3 +40,12 @@
 | CS.RU.01 |High      |Pass    |Lidar data collection and processing were tested on ROS 2.|
 | CS.RU.02 |High      |Pass    |Real-time data processing performance on Ubuntu with ROS 2 was evaluated.|
 | CS.RU.03 |Medium      |Pass    |Integration of simulation and real-world data was tested on ROS 2 and Ubuntu.|
+| CS.RU.04 |High       |Pass    |Performance of autonomous navigation algorithms was analyzed on ROS 2.|
+| CS.RU.05 |Medium       |Pass    |Visualization and analysis of point cloud data were tested on ROS 2.|
+| CS.RU.06 |Low       |Pass    |Data processing capacities and scalability of the system were evaluated on ROS 2 and Ubuntu.|
+| BR.BK.01 |High      |Pass    |System data was automatically backed up at specified intervals.|
+| BR.BK.02 |Medium      |Pass    |Backup was initiated and monitored manually by the user|
+| BR.BK.03 |High      |Pass    |System performance was evaluated during the backup process.|
+| BR.BK.04 |Medium      |Pass    |Integrity and accessibility of backup files were tested.|
+| BR.BK.05 |High      |Pass    |Simulation and analysis of data losses and corruptions during backup.|
+| BR.BK.06 |Low      |Pass    |Performance comparison of different backup scenarios (full backup, incremental backup).|
