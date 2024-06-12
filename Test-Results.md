@@ -49,3 +49,25 @@
 | BR.BK.04 |Medium      |Pass    |Integrity and accessibility of backup files were tested.|
 | BR.BK.05 |High      |Pass    |Simulation and analysis of data losses and corruptions during backup.|
 | BR.BK.06 |Low      |Pass    |Performance comparison of different backup scenarios (full backup, incremental backup).|
+| BR.RS.01 |High      |Pass    |Full recovery of backed-up data.|
+| BR.RS.02 |Medium      |Pass    |Data integrity was ensured during the recovery process.|
+| BR.RS.03 |High      |Pass    |Recovery time and performance were evaluated.|
+| BR.RS.04 |Medium      |Pass    |Testing of different recovery scenarios (full recovery, selective recovery).|
+| BR.RS.05  |High      |Pass    |Simulation and analysis of errors and interruptions during the recovery process.|
+| BR.RS.06  |Low      |Pass    |Accuracy and reliability of user-initiated manual recovery operations.|
+| SP.MM.01 |High      |Pass    |Monitoring of system resource usage (CPU, RAM, network).|
+| SP.MM.02 |Medium       |Pass    |System performance was monitored under different load conditions.|
+| SP.MM.03 |High      |Pass    |System response time was measured under different data processing scenarios.|
+| SP.MM.04 |Medium       |Pass    |System performance was evaluated for data processing with different data volumes.|
+| SP.MM.05 |High      |Pass    |Accuracy of real-time performance monitoring and reporting tools was tested.|
+| SP.MM.06 |Low      |Pass    |User experience was evaluated during performance monitoring.|
+| SEC.DS.01 |High      |Pass    |Data was encrypted during transmission and storage.|
+| SEC.DS.02 |Medium       |Pass    |Effectiveness of encryption algorithms used for data security was tested.|
+| SEC.DS.03 |High      |Pass    |Effectiveness of measures and response processes against data security breaches was evaluated.|
+| SEC.DS.04 |Medium       |Pass    |Correct operation of data access controls (user roles and permissions) was tested.|
+| SEC.DS.05 |High      |Pass    |Ensured data integrity and accuracy during data processing and transmission processes.|
+| SEC.DS.06 |Low      |Pass    |Regular updates of software and tools used for data security were tested.|
+| RTDP.01 |High      |Pass    |Performance of real-time data processing system was evaluated.|
+| RTDP.02 |Medium       |Pass    |Real-time processing capabilities were tested with different data sets.|
+| RTDP.03 |High      |Pass    |Data loss and latency were analyzed during real-time data processing.|
+| RTDP.04 |Medium       |Pass    |Scalability and flexibility performance of the real-time data processing system were evaluated.|
