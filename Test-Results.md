@@ -15,22 +15,13 @@
 | UI.LDA.06 |Low    |Pass    |The accuracy of Lidar data for moving and stationary objects was tested.|
 | UI.RLA.01 |Medium     |Pass    |The reinforcement learning algorithm adapted navigation strategies according to environmental conditions.|
 | UI.RLA.02  |Medium     |Pass    |The reinforcement learning algorithm adapted navigation strategies according to environmental conditions.|
-| UI.RLA.03 |High     |Pass    |The algorithm's retraining and adaptation process was evaluated
-according to changing conditions.|
-| UI.RLA.04  |High      |Pass    |The algorithm's performance was tested on different road types
-(urban, highway, rural).|
-| UI.RLA.05  |Medium     |Pass    |The algorithm's performance and coordination ability against
-multiple agents were examined.|
-| UI.RLA.06  |Low     |Pass    |The algorithm's impact on energy efficiency and fuel
-consumption was evaluated.|
-| UI.RTDV.01 |Medium     |Pass    |The movement of the fire truck and the point cloud data were
-visualized in real-time.|
-| UI.RTDV.02 |Medium     |Pass    |Real-time data was visualized on different devices (tablet,
-computer).|
+| UI.RLA.03 |High     |Pass    |The algorithm's retraining and adaptation process was evaluated according to changing conditions.|
+| UI.RLA.04  |High      |Pass    |The algorithm's performance was tested on different road types (urban, highway, rural).|
+| UI.RLA.05  |Medium     |Pass    |The algorithm's performance and coordination ability against multiple agents were examined.|
+| UI.RLA.06  |Low     |Pass    |The algorithm's impact on energy efficiency and fuel consumption was evaluated.|
+| UI.RTDV.01 |Medium     |Pass    |The movement of the fire truck and the point cloud data were visualized in real-time.|
+| UI.RTDV.02 |Medium     |Pass    |Real-time data was visualized on different devices (tablet, computer).|
 | UI.RTDV.03 |High     |Pass    |The seamless and low-latency real-time data stream was tested.|
-| UI.RTDV.04 |Medium     |Pass    |The transmission performance of real-time data under different
-network conditions (Wi-Fi, LTE, Ethernet) was evaluated.|
-| UI.RTDV.05 |High      |Pass    |The system's CPU and memory usage during real-time data
-visualization were monitored.|
-| UI.RTDV.06 |Low      |Pass    |The impact of real-time data visualization on user experience was
-measured through surveys and feedback.|
+| UI.RTDV.04 |Medium     |Pass    |The transmission performance of real-time data under different network conditions(Wi-Fi, LTE, Ethernet)was evaluated.|
+| UI.RTDV.05 |High      |Pass    |The system's CPU and memory usage during real-time data visualization were monitored.|
+| UI.RTDV.06 |Low      |Pass    |The impact of real-time data visualization on user experience was measured through surveys and feedback.|
