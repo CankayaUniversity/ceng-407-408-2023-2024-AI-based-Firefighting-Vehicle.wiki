@@ -70,7 +70,7 @@ For the AI-driven fire engine navigation system project to be considered success
 
 # TEST DESIGN SPECIFICATIONS
 
-### 6.1 UI Interactions
+### UI Interactions
 
 ##### Features to be Tested
 
