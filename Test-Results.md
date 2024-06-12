@@ -25,3 +25,18 @@
 | UI.RTDV.04 |Medium     |Pass    |The transmission performance of real-time data under different network conditions(Wi-Fi, LTE, Ethernet)was evaluated.|
 | UI.RTDV.05 |High      |Pass    |The system's CPU and memory usage during real-time data visualization were monitored.|
 | UI.RTDV.06 |Low      |Pass    |The impact of real-time data visualization on user experience was measured through surveys and feedback.|
+| CS.AU.01 |High      |Pass    |Invalid credentials were entered for login.|
+| CS.AU.02 |High       |Pass    |Valid credentials were entered for login.|
+| CS.AU.03 |Medium      |Pass    |Password reset was done using the "Forgot Password" option.|
+| CS.AU.04 |High       |Pass    |Login was done using multi-factor authentication (MFA).|
+| CS.AU.05 |Medium      |Pass    |The system's behavior was tested when the network connection was lost during authentication.|
+| CS.AU.06  |High      |Pass    |Unauthorized access attempts with authentication credentials were monitored and reported.|
+| CS.AO.01 |Medium      |Pass    |User information was added.|
+| CS.AO.02 |Medium      |Pass    |User information was edited.|
+| CS.AO.03 |Low      |Pass    |User information was deleted.|
+| CS.AO.04 |Medium      |Pass    |User profile picture was added.|
+| CS.AO.05 |High      |Pass    |User profile information was updated without data loss or corruption.|
+| CS.AO.06 |Medium      |Pass    |Data backup and recovery operations related to user account information were tested.|
+| CS.RU.01 |High      |Pass    |Lidar data collection and processing were tested on ROS 2.|
+| CS.RU.02 |High      |Pass    |Real-time data processing performance on Ubuntu with ROS 2 was evaluated.|
+| CS.RU.03 |Medium      |Pass    |Integration of simulation and real-world data was tested on ROS 2 and Ubuntu.|
