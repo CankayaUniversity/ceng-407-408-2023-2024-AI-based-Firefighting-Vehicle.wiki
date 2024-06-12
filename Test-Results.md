@@ -8,7 +8,7 @@
 | UI.AN.05 |Medium     |Pass    |The fire truck recalculated the fastest and safest route upon receiving an emergency signal.|
 | UI.AN.06 |Low    |Pass    |The fire truck adjusted its performance according to different weather conditions (rain, snow, fog).|
 | UI.LDA.01 |Medium     |Pass    |Lidar data was collected and visualized as a point cloud.|
-| UI.LDA.02 |Medium     |Pass    |Delay and data loss in Lidar data collection were analyzed|
+| UI.LDA.02 |Medium     |Pass    |Delay and data loss in Lidar data collection were analyzed.|
 | UI.LDA.03 |High    |Pass    |Lidar data was collected and processed at different speeds.|
 | UI.LDA.04 |High    |Pass    |The Lidar sensor ensured accurate detection of various obstacles and objects.|
 | UI.LDA.05 |Medium     |Pass    |Lidar data was collected and compared under night and day conditions.|
@@ -44,7 +44,7 @@
 | CS.RU.05 |Medium       |Pass    |Visualization and analysis of point cloud data were tested on ROS 2.|
 | CS.RU.06 |Low       |Pass    |Data processing capacities and scalability of the system were evaluated on ROS 2 and Ubuntu.|
 | BR.BK.01 |High      |Pass    |System data was automatically backed up at specified intervals.|
-| BR.BK.02 |Medium      |Pass    |Backup was initiated and monitored manually by the user|
+| BR.BK.02 |Medium      |Pass    |Backup was initiated and monitored manually by the user.|
 | BR.BK.03 |High      |Pass    |System performance was evaluated during the backup process.|
 | BR.BK.04 |Medium      |Pass    |Integrity and accessibility of backup files were tested.|
 | BR.BK.05 |High      |Pass    |Simulation and analysis of data losses and corruptions during backup.|
